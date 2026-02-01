@@ -1,0 +1,333 @@
+{
+  "parlay_id": "feb1-2026-soccer-sgp",
+  "created_at": "2026-01-31T23:59:00Z",
+  "target_date": "2026-02-01",
+  "stake": 10.00,
+  "target_return": 6000.00,
+  "source": "FanDuel Sportsbook",
+  "selections": [
+    {
+      "leg": 1,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "Over 1.5 Goals",
+      "odds": -850,
+      "category": "goals",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 2,
+      "match": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "selection": "Over 1.5 Goals",
+      "odds": -800,
+      "category": "goals",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 3,
+      "match": "Man Utd vs Fulham",
+      "league": "Premier League",
+      "selection": "Over 1.5 Goals",
+      "odds": -600,
+      "category": "goals",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 4,
+      "match": "Inter vs Cremonese",
+      "league": "Serie A",
+      "selection": "Over 1.5 Goals",
+      "odds": -550,
+      "category": "goals",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 5,
+      "match": "Parma vs Juventus",
+      "league": "Serie A",
+      "selection": "Over 1.5 Goals",
+      "odds": -320,
+      "category": "goals",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 6,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "Over 2.5 Goals",
+      "odds": -225,
+      "category": "goals",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 7,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "BTTS Yes",
+      "odds": -116,
+      "category": "btts",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 8,
+      "match": "Tottenham vs Man City",
+      "league": "Premier League",
+      "selection": "BTTS Yes",
+      "odds": -130,
+      "category": "btts",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 9,
+      "match": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "selection": "Real Madrid Over 1.5 Team Goals",
+      "odds": -390,
+      "category": "team_goals",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 10,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "Dortmund Over 1.5 Team Goals",
+      "odds": -400,
+      "category": "team_goals",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 11,
+      "match": "Inter vs Cremonese",
+      "league": "Serie A",
+      "selection": "Inter Over 1.5 Team Goals",
+      "odds": -350,
+      "category": "team_goals",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 12,
+      "match": "Man Utd vs Fulham",
+      "league": "Premier League",
+      "selection": "Man Utd Over 1.5 Team Goals",
+      "odds": -300,
+      "category": "team_goals",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 13,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "8+ Match Shots on Target",
+      "odds": -500,
+      "category": "shots_on_target",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 14,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "Dortmund 5+ Shots on Target",
+      "odds": -650,
+      "category": "shots_on_target",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 15,
+      "match": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "selection": "8+ Match Shots on Target",
+      "odds": -650,
+      "category": "shots_on_target",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 16,
+      "match": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "selection": "Real Madrid 5+ Shots on Target",
+      "odds": -900,
+      "category": "shots_on_target",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 17,
+      "match": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "selection": "Over 10 Corners",
+      "odds": -120,
+      "category": "corners",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 18,
+      "match": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "selection": "Real Madrid Win",
+      "odds": -450,
+      "category": "wins",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 19,
+      "match": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "selection": "Dortmund Win",
+      "odds": -450,
+      "category": "wins",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 20,
+      "match": "Man Utd vs Fulham",
+      "league": "Premier League",
+      "selection": "Man Utd Win",
+      "odds": -175,
+      "category": "wins",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 21,
+      "match": "Inter vs Cremonese",
+      "league": "Serie A",
+      "selection": "Inter Win",
+      "odds": -380,
+      "category": "wins",
+      "verified": false,
+      "notes": "Estimated based on typical market odds"
+    },
+    {
+      "leg": 22,
+      "match": "Parma vs Juventus",
+      "league": "Serie A",
+      "selection": "Juventus Win",
+      "odds": -230,
+      "category": "wins",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 23,
+      "match": "PSG vs Strasbourg",
+      "league": "Ligue 1",
+      "selection": "PSG Win",
+      "odds": -170,
+      "category": "wins",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 24,
+      "match": "Tottenham vs Man City",
+      "league": "Premier League",
+      "selection": "Man City or Draw",
+      "odds": -500,
+      "category": "double_chance",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 25,
+      "match": "Nottm Forest vs Crystal Palace",
+      "league": "Premier League",
+      "selection": "Forest Win or Draw",
+      "odds": -200,
+      "category": "double_chance",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    },
+    {
+      "leg": 26,
+      "match": "Aston Villa vs Brentford",
+      "league": "Premier League",
+      "selection": "Villa Win or Draw",
+      "odds": -200,
+      "category": "double_chance",
+      "verified": true,
+      "verified_at": "2026-01-31T22:00:00Z"
+    }
+  ],
+  "summary": {
+    "total_legs": 26,
+    "verified_legs": 18,
+    "estimated_legs": 8,
+    "combined_multiplier": 2415.23,
+    "potential_return": 24152.30
+  },
+  "matches": [
+    {
+      "name": "Dortmund vs Heidenheim",
+      "league": "Bundesliga",
+      "kickoff": "2026-02-01T14:30:00Z",
+      "legs_count": 7
+    },
+    {
+      "name": "Real Madrid vs Rayo",
+      "league": "La Liga",
+      "kickoff": "2026-02-01T20:00:00Z",
+      "legs_count": 6
+    },
+    {
+      "name": "Man Utd vs Fulham",
+      "league": "Premier League",
+      "kickoff": "2026-02-01T15:00:00Z",
+      "legs_count": 3
+    },
+    {
+      "name": "Inter vs Cremonese",
+      "league": "Serie A",
+      "kickoff": "2026-02-01T14:00:00Z",
+      "legs_count": 3
+    },
+    {
+      "name": "Parma vs Juventus",
+      "league": "Serie A",
+      "kickoff": "2026-02-01T19:45:00Z",
+      "legs_count": 2
+    },
+    {
+      "name": "Tottenham vs Man City",
+      "league": "Premier League",
+      "kickoff": "2026-02-01T17:30:00Z",
+      "legs_count": 2
+    },
+    {
+      "name": "PSG vs Strasbourg",
+      "league": "Ligue 1",
+      "kickoff": "2026-02-01T20:00:00Z",
+      "legs_count": 1
+    },
+    {
+      "name": "Nottm Forest vs Crystal Palace",
+      "league": "Premier League",
+      "kickoff": "2026-02-01T15:00:00Z",
+      "legs_count": 1
+    },
+    {
+      "name": "Aston Villa vs Brentford",
+      "league": "Premier League",
+      "kickoff": "2026-02-01T15:00:00Z",
+      "legs_count": 1
+    }
+  ]
+}
